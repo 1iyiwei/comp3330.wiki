@@ -6,29 +6,29 @@ This is the [http://i.cs.hku.hk/~lywei/courses/cs3330-aut14/index.php?title=Sche
 |-
 | week || (Tue) 3:30pm - 4:20pm || (Fri) 3:30pm - 5:20pm
 |-
-| 1 || [Sep 1] introduction || [Sep 4] introduction
+| 1 || (Sep 1) introduction || (Sep 4) introduction
 |-
-| 2 || [Sep 8] the visible || [Sep 11] the visible
+| 2 || (Sep 8) the visible || (Sep 11) the visible
 |-
-| 3 || [Sep 15] the visible || [Sep 18] the invisible
+| 3 || (Sep 15) the visible || (Sep 18) the invisible
 |-
-| 4 || [Sep 22] the invisible || [Sep 25] data management
+| 4 || (Sep 22) the invisible || (Sep 25) data management
 |-
-| 5 || [Sep 29] data management || [Oct 2] project
+| 5 || (Sep 29) data management || (Oct 2) project
 |-
-| 6 || [Oct 6] social computing || [Oct 9] social computing
+| 6 || (Oct 6) social computing || (Oct 9) social computing
 |-
-| 7 || [Oct 20] project proposal || [Oct 23] project proposal
+| 7 || (Oct 20) project proposal || (Oct 23) project proposal
 |-
-| 8 || [Oct 27] project proposal || [Oct 30] media
+| 8 || (Oct 27) project proposal || (Oct 30) media
 |-
-| 9 || [Nov 3] media || [Nov 6] no class, UG info day
+| 9 || (Nov 3) media || (Nov 6) no class, UG info day
 |-
-| 10 || [Nov 10] custom UI || [Nov 13] graphics
+| 10 || (Nov 10) custom UI || (Nov 13) graphics
 |-
-| 11 || [Nov 17] graphics || [Nov 20] sensor & location
+| 11 || (Nov 17) graphics || (Nov 20) sensor & location
 |-
-| 12 || [Nov 24] no class, moved to Nov 27 || [Nov 27] final project demo (CPD-LG.09, 3:30-6:30 pm)
+| 12 || (Nov 24) no class, moved to Nov 27 || (Nov 27) final project demo (CPD-LG.09, 3:30-6:30 pm)
 |}
 
 
