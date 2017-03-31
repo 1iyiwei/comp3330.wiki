@@ -1,0 +1,247 @@
+'''Note: to obtain access for all materials below, please login to Moodle first (right click to open in a new tab/window if you want to remain on this page).'''
+
+This is the [http://i.cs.hku.hk/~lywei/courses/cs3330-aut14/index.php?title=Schedule schedule] from last time for your reference.
+
+{| style= border="1"
+|-
+| week || (Tue) 3:30pm - 4:20pm || (Fri) 3:30pm - 5:20pm
+|-
+| 1 || [Sep 1] introduction || [Sep 4] introduction
+|-
+| 2 || [Sep 8] the visible || [Sep 11] the visible
+|-
+| 3 || [Sep 15] the visible || [Sep 18] the invisible
+|-
+| 4 || [Sep 22] the invisible || [Sep 25] data management
+|-
+| 5 || [Sep 29] data management || [Oct 2] project
+|-
+| 6 || [Oct 6] social computing || [Oct 9] social computing
+|-
+| 7 || [Oct 20] project proposal || [Oct 23] project proposal
+|-
+| 8 || [Oct 27] project proposal || [Oct 30] media
+|-
+| 9 || [Nov 3] media || [Nov 6] no class, UG info day
+|-
+| 10 || [Nov 10] custom UI || [Nov 13] graphics
+|-
+| 11 || [Nov 17] graphics || [Nov 20] sensor & location
+|-
+| 12 || [Nov 24] no class, moved to Nov 27 || [Nov 27] final project demo (CPD-LG.09, 3:30-6:30 pm)
+|}
+
+
+
+<!--Week 1-->
+== Sep 1 & 4: Introduction ==
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=647320 pilot.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=647321 fundamental.pptx]
+
+'''Reading'''
+* Required
+** What is Android
+*** [http://developer.android.com/about/index.html Google]
+*** [http://en.wikipedia.org/wiki/Android_%28operating_system%29 Wikipedia]
+** [http://developer.android.com/about/start.html Getting started]
+** [http://developer.android.com/guide/components/fundamentals.html Fundamentals]
+<!--
+** [http://en.wikipedia.org/wiki/Dalvik_%28software%29 Dalvik] (just the basic ideas not gory details)
+-->
+* [http://moodle.hku.hk/mod/folder/view.php?id=647339 Example code]
+* Bonus
+** Some mobile apps: [[http://www.layar.com/blog/ Layar]] [[http://www.google.com/mobile/goggles/ Google Goggles]] [[http://www.youtube.com/watch?v=h2OfQdYrHRs Word Lens]]  [[http://www.youtube.com/watch?v=M9b8NlMd79w BlindType]] [[https://eyenetra.com/ Netra]] [[https://en.wikipedia.org/wiki/Square,_Inc. Square]]
+
+'''Assignment'''
+
+* Installation
+** [http://developer.android.com/sdk/index.html Android Studio]
+*** [http://developer.android.com/training/basics/firstapp/index.html First app]
+*** (We will walk this through during the first tutorial but it is best if you try ahead.)
+** Or whatever your own choosing (as long as you can complete all programming assignments)
+* [http://moodle.hku.hk/mod/assign/view.php?id=647347 Elevator control] due Sep 9 2015
+** [Optional assignment for you to review Java]
+
+<!--Week 2-->
+
+== Sep 8 - 15: The Visible - Activities and Views ==
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=647322 activity.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=647323 view.pptx]
+
+'''Reading'''
+* Required
+** [http://developer.android.com/guide/topics/fundamentals/activities.html Activities]
+*** [http://developer.android.com/guide/topics/fundamentals/tasks-and-back-stack.html Tasks and Back Stack] (just the basic part)
+** [http://developer.android.com/guide/topics/intents/intents-filters.html Intents]
+*** [http://developer.android.com/reference/android/content/Intent.html More]
+** [http://developer.android.com/guide/topics/ui/index.html Basic UI]
+*** [http://developer.android.com/guide/topics/ui/declaring-layout.html Layouts]
+*** [http://developer.android.com/guide/topics/ui/controls.html Input Controls]
+*** [http://developer.android.com/guide/topics/ui/ui-events.html Input Events]
+
+* [http://moodle.hku.hk/mod/folder/view.php?id=647340 Example code]
+** ApiDemos under Android SDK samples
+
+* Bonus
+** [http://developer.android.com/guide/topics/ui/how-android-draws.html How Android Draws Views]
+
+''' Assignment '''
+* [http://moodle.hku.hk/mod/assign/view.php?id=647349 Pairs card game]
+
+<!-- week 3 & 4 -->
+
+== Sep 18 - 22: The Invisible - Services and Receivers ==
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=647324 service.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=647325 process_thread.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=647326 receiver.pptx]
+'''Reading'''
+* Required
+** [http://developer.android.com/guide/topics/fundamentals/services.html Services]
+*** [http://developer.android.com/reference/android/app/Service.html More]
+*** [http://developer.android.com/guide/topics/fundamentals/bound-services.html Bound Services]
+** [http://developer.android.com/guide/topics/fundamentals/processes-and-threads.html Processes and Threads]
+** [http://developer.android.com/reference/android/content/BroadcastReceiver.html Broadcast Receiver]
+*** [http://developer.android.com/guide/topics/manifest/receiver-element.html Receiver element under manifest]
+
+* [http://moodle.hku.hk/mod/folder/view.php?id=647341 Example code]
+
+
+<!--week 4 & 5-->
+
+= Sep 25 - Oct 2: Data Management =
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=647327 data_storage.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=647328 database.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=647329 content_provider.pptx]
+'''Reading'''
+* Required
+** [http://developer.android.com/guide/topics/data/data-storage.html Data Storage]
+** [http://developer.android.com/guide/topics/providers/content-providers.html Content Providers]
+*** [http://developer.android.com/guide/topics/providers/content-provider-basics.html Content Provider Basics]
+*** [http://developer.android.com/guide/topics/providers/content-provider-creating.html Creating a Content Provider]
+<!--** [http://developer.android.com/guide/topics/fundamentals/loaders.html Loaders]-->
+<!--** [http://developer.android.com/guide/topics/security/security.html Security]-->
+* [http://moodle.hku.hk/mod/folder/view.php?id=647342 Example code]
+* Optional
+** [http://en.wikipedia.org/wiki/Relational_database Relational Database]
+** [http://en.wikipedia.org/wiki/SQL SQL]
+** [http://www.google.com/search?q=sql+injection SQL Injection]
+
+
+<!--week 6-->
+
+= Oct 6 - 9: Project =
+''' Slides '''
+* [http://moodle.hku.hk/mod/resource/view.php?id=647330 project.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=647331 project_past.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=647332 social_computing.pptx]
+
+''' Assignment '''
+* [http://moodle.hku.hk/mod/assign/view.php?id=647351 project proposal] due Oct 18 2015
+* [http://moodle.hku.hk/mod/assign/view.php?id=647353 music player] due Nov 8 2015
+
+<!--week 7-->
+
+= Oct 20 - 27 : Project Proposals =
+''' Information '''
+* [http://moodle.hku.hk/mod/resource/view.php?id=689630 presentation order]
+
+<!--week 8-->
+
+= Oct 27 - Nov 3: Multimedia =
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=647333 multimedia.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=694482 multimedia_tutorial.pptx]
+
+''' Reading '''
+* Required
+** [http://developer.android.com/guide/topics/media/index.html Multimedia and Camera]
+*** [http://developer.android.com/guide/topics/media/mediaplayer.html Media Playback]
+*** [http://developer.android.com/reference/android/os/PowerManager.html Power Manager]
+*** [http://developer.android.com/guide/topics/media/camera.html Camera]
+*** [http://developer.android.com/guide/topics/media/audio-capture.html Audio Capture]
+* [http://moodle.hku.hk/mod/folder/view.php?id=647346 Example code]
+
+<!--week 9-->
+
+= Nov 10 : Custom UI =
+''' Slides '''
+* [http://moodle.hku.hk/mod/resource/view.php?id=647334 custom_ui.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=701444 custom_ui_tutorial.pptx]
+
+''' Reading '''
+* Required
+** [http://developer.android.com/guide/topics/ui/themes.html Styles and Themes]
+** [http://developer.android.com/guide/topics/ui/custom-components.html Custom Components]
+* Optional
+** [http://developer.android.com/guide/topics/ui/how-android-draws.html How Android Draws Views]
+
+''' [http://moodle.hku.hk/mod/folder/view.php?id=693862 Sample code] '''
+* [http://moodle.hku.hk/mod/folder/view.php?id=693862 HelloStyleTheme]
+* [http://developer.android.com/resources/samples/ApiDemos/index.html ApiDemos]
+** [http://developer.android.com/resources/samples/ApiDemos/src/com/example/android/apis/view/LabelView.html LabelView]
+*** [CustomView1.java] [LabelView.java] [custom_view_1.xml] [attrs.xml]
+** [http://developer.android.com/resources/samples/ApiDemos/src/com/example/android/apis/view/List4.html List4]
+*** [List4.java] [Shakespeare.java]
+** [http://developer.android.com/resources/samples/ApiDemos/src/com/example/android/apis/view/List6.html List6]
+*** [List6.java] 
+* [http://developer.android.com/resources/samples/NotePad/index.html NotePad]
+** [http://developer.android.com/resources/samples/NotePad/src/com/example/android/notepad/NoteEditor.html NoteEditor]
+
+<!--week 10-->
+
+= Nov 13 - 17 : Graphics =
+''' Slides '''
+* [http://moodle.hku.hk/mod/resource/view.php?id=647338 graphics.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=707257 graphics_tutorial.pptx]
+
+''' Reading '''
+* Required
+** [http://developer.android.com/guide/topics/graphics/index.html Graphics]
+
+''' [http://moodle.hku.hk/mod/folder/view.php?id=647345 Sample code] '''
+* [http://moodle.hku.hk/mod/folder/view.php?id=647345 HelloDraw]
+* [http://developer.android.com/resources/samples/Snake/index.html Snake Game]
+* [http://developer.android.com/resources/samples/LunarLander/index.html Lunar Lander]
+* [http://moodle.hku.hk/mod/folder/view.php?id=693862 ApiDemos]
+**[http://developer.android.com/resources/samples/ApiDemos/src/com/example/android/apis/animation/BouncingBalls.html Bouncing Balls]
+** [http://developer.android.com/resources/samples/ApiDemos/src/com/example/android/apis/animation/LayoutAnimations.html Layout Animations]
+** [http://developer.android.com/resources/samples/ApiDemos/src/com/example/android/apis/animation/LayoutAnimationsByDefault.html Layout Animations By Default]
+*** [http://developer.android.com/resources/samples/ApiDemos/res/layout/layout_animations_by_default.html layout_animations_by_default.xml]
+** [http://developer.android.com/resources/samples/ApiDemos/src/com/example/android/apis/graphics/index.html Graphics API Demos]
+*** [GLSurfaceViewActivity.java] [CubeRenderer.java]
+* [http://moodle.hku.hk/mod/folder/view.php?id=647345 HelloOpenGLES10]
+
+
+<!--week 11-->
+= Nov 20 : Sensor & Location =
+
+'''Slides'''
+* [http://moodle.hku.hk/mod/resource/view.php?id=647336 sensor.pptx]
+* [http://moodle.hku.hk/mod/resource/view.php?id=647337 location.pptx]
+
+'''Reading'''
+* Required
+** [http://developer.android.com/guide/topics/sensors/sensors_overview.html Sensors]
+*** [http://developer.android.com/guide/topics/sensors/sensors_motion.html Motion sensors]
+*** [http://developer.android.com/guide/topics/sensors/sensors_position.html Position sensors]
+*** [http://developer.android.com/guide/topics/sensors/sensors_environment.html Environment sensors]
+** [http://developer.android.com/guide/topics/location/index.html Location and Maps]
+*** [http://developer.android.com/guide/topics/location/strategies.html Strategies]
+*** [http://developer.android.com/reference/android/location/LocationManager.html#addProximityAlert%28double,%20double,%20float,%20long,%20android.app.PendingIntent%29 Proximity Alert]
+
+'''Sample code'''
+* [http://moodle.hku.hk/mod/folder/view.php?id=647343 HelloSensors]
+* [http://moodle.hku.hk/mod/folder/view.php?id=647344 HelloLocation]
+
+<!--week 12-->
+
+= Nov 27 : Final project demos =
+* Where: [http://www.exam.hku.hk/room/Facilities.htm?CPD-LG.09 CPD-LG.09]
+* When: 3:30 - 6:30 pm
+* Who: [http://moodle.hku.hk/mod/resource/view.php?id=713256 teams]
