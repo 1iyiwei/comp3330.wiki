@@ -1,0 +1,75 @@
+''' CS3330 - Interactive Mobile Application Design and Programming '''
+
+== Information (autumn semester 2015) ==
+
+Time
+* Tue 3:30pm - 4:20pm 
+* Fri 3:30pm - 5:20pm 
+
+Place
+* [http://www.adqa.hku.hk/exam/room/Facilities.htm?LE8 LE8] - for first lecture, student presentations, and project demos
+* HW 312 - for other lectures and tutorials
+
+Mediums
+* [http://moodle.hku.hk/course/view.php?id=39714 Moodle]
+** If you are not enrolled in the class, you can still access as a guest. Just go to [http://www.cs.hku.hk/programme/courses-offered.jsp here], click the link "COMP3330", click "Non-enrolled student", and then login with your HKU Portal account.
+
+Course instructor
+* [mailto:c3330@cs.hku.hk Li-Yi WEI]
+** Office hours: 4:30-6:00 pm Tuesdays, or by email anytime 
+
+Tutor
+* [mailto:c3330@cs.hku.hk Yating YUE]
+** Office hours: TBD
+
+== Prerequisite ==
+
+Java (CSIS0396 or COMP2396)
+
+== Enrollment ==
+
+There is a capacity limit for this class, and a prerequisite for Java.
+The former is for the collective course quality, while the latter is for your individual survival and happiness.
+
+'''Capacity'''
+
+This is not an ordinary CS course; in addition to the usual lectures, tutorials, and assignments, you will also present your proposals, demo your apps, and work in teams. My past experience indicated that the ideal class size is no more than 20 to 30 students; beyond that the class will be too crowded for proper interaction and for me to pay sufficient attention to individual projects.
+
+'''Prerequisite'''
+
+You will need sufficient programming skills in Java to be able to enjoy this class. Thus, you either should have met the official prerequisite, or can pick up Java yourself before the class begins.
+We will have a short assignment to sanity check your Java ability, due before the end of the first week of the semester to allow time to add or drop the course.
+For those who haven't take Java before, we will use this assignment to decide whether we can add you to the class (subject to the capacity constraint).
+
+'''Decision'''
+
+Please come to the class during the first week; it is not possible to decide enrollment before that.
+
+'''FYP'''
+
+I am open to final year projects related mobile computing. I think the format and timeline of FYP are more suitable for learning mobile computing than a single-semester course. I will probably entirely switch c3330 to FYP next year, removing the disadvantages (e.g. single semester, mandatory final exam) while retaining the advantages (e.g. group discussions and demos).
+
+== Grading ==
+* Programming + written assignments (24%)
+* Final project (26%)
+* Exam (50%)
+** I personally prefer not to have any exam for such a project oriented course, but this is the school requirement.
+* Selling your app or landing a job (priceless)
+
+== Reading ==
+
+There is no required textbook; all relevant information about Android development can be found online, especially the Android developer site [http://developer.android.com/ http://developer.android.com/]. That is all I needed for learning Android.
+There are also plenty online tutorials such as [https://www.youtube.com/playlist?list=PL6gx4Cwl9DGBsvRxJJOzG4r4k_zLKrnxl this one] that can help you learn Android.
+
+I also highly recommend the HCI course offered by Coursera ([https://www.coursera.org/course/hci old Stanford version] and [https://www.coursera.org/course/hciucsd new UCSD version]), which offers great lessons for designing your final projects. We won't have time covering this in class, but you can easily follow the course yourself.
+Note that the course evaluation will include materials from this HCI online course.
+
+== [[Schedule]] ==
+* [https://intranet.cs.hku.hk/csintranet/contents/timetable/tt1516-1.pdf CS timetable 2015 Autumn]
+
+== About wiki ==
+
+* Consult the [//meta.wikimedia.org/wiki/Help:Contents User's Guide] for information on using the wiki software.
+* [//www.mediawiki.org/wiki/Manual:Configuration_settings Configuration settings list]
+* [//www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
+* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki release mailing list]
